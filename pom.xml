@@ -48,7 +48,7 @@
     </modules>
 
     <properties>
-        <h2.version>2.5.252</h2.version>
+        <h2.version>2.6.260</h2.version>
         <hikaricp.version>7.1.0</hikaricp.version>
         <hibernate.version>7.4.17.Final</hibernate.version>
     </properties>
